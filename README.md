@@ -26,7 +26,7 @@ thiizord@arcade:~$ whoami
 thiizord@arcade:~$ cat profile.txt
 > QA mode activated
 > Becoming a QA Engineer — testing code and leveling up
-> Stack loaded: JavaScript · Python · HTML · CSS · Kotlin · TypeScript · PHP · C++ · C#
+> Stack loaded: JavaScript · Python · HTML · CSS · Kotlin · TypeScript · PHP · C++ · C# · FastAPI · React
 > QA kit loaded: Playwright · Cypress · JUnit · JaCoCo
 
 thiizord@arcade:~$ ./run_tests.sh
@@ -49,7 +49,7 @@ thiizord@arcade:~$ git status
 | **BASE**    | Maringá, PR 🇧🇷                                                |
 | **QUEST**   | Aprender desenvolvimento construindo projetos reais          |
 | **NEXT LVL**| Tornar-se Engenheiro de QA — caçando bugs em projetos reais  |
-| **LOADOUT** | `JavaScript` `Python` `HTML` `CSS` `Kotlin` `TypeScript` `PHP` `C++` `C#` |
+| **LOADOUT** | `JavaScript` `Python` `HTML` `CSS` `Kotlin` `TypeScript` `PHP` `C++` `C#` `FastAPI` `React` |
 | **QA KIT**  | `Playwright` `Cypress` `JUnit` `JaCoCo`                      |
 | **GUILD**   | [github.com/Thiizord](https://github.com/Thiizord)           |
 
@@ -59,7 +59,7 @@ thiizord@arcade:~$ git status
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,py,html,css,kotlin,ts,php,cpp,cs,git,github,vscode,docker,powershell,cmake&theme=dark" alt="Tech stack: JavaScript, Python, HTML, CSS, Kotlin, TypeScript, PHP, C++, C#, Git, GitHub, VS Code, Docker, PowerShell, CMake"/>
+    <img src="https://skillicons.dev/icons?i=js,py,html,css,kotlin,ts,php,cpp,cs,git,github,vscode,docker,powershell,cmake,fastapi,react&theme=dark" alt="Tech stack: JavaScript, Python, HTML, CSS, Kotlin, TypeScript, PHP, C++, C#, FastAPI, React, Git, GitHub, VS Code, Docker, PowerShell, CMake"/>
   </a>
 </div>
 
@@ -95,7 +95,7 @@ thiizord@arcade:~$ git status
 | **Base** | Maringá, PR |
 
 ### Linguagens usadas (repositórios próprios e co-ops)
-`JavaScript` `Python` `HTML` `CSS` `Kotlin` `TypeScript` `PHP` `C++` `C#` `PowerShell` `Shell` `Dockerfile`
+`JavaScript` `Python` `HTML` `CSS` `Kotlin` `TypeScript` `PHP` `C++` `C#` `PowerShell` `Shell` `Dockerfile` `FastAPI` `React`
 
 > Dados verificados via API pública do GitHub. Nenhum valor é inventado.
 
@@ -143,6 +143,9 @@ thiizord@arcade:~$ git status
   <a href="https://github.com/Thiizord/QA-testes-hemonorte">
     <img src="https://img.shields.io/badge/QA--testes--hemonorte-00E5FF?style=for-the-badge&labelColor=0D0D12" alt="Quest: QA-testes-hemonorte"/>
   </a>
+  <a href="https://github.com/Thiizord/Sentinel-QA">
+    <img src="https://img.shields.io/badge/Sentinel--QA-39FF14?style=for-the-badge&labelColor=0D0D12" alt="Quest: Sentinel-QA"/>
+  </a>
 </div>
 
 > 🎯 **[Planner-guild-run](https://github.com/Thiizord/Planner-guild-run)** — Planner feito para o game **GuildRun**, para estudo de códigos. `JavaScript` `CSS` `Python` `HTML`
@@ -156,6 +159,8 @@ thiizord@arcade:~$ git status
 > 🦭 **[repo-sealworld](https://github.com/Thiizord/repo-sealworld)** — Website front-end. `HTML` `CSS`
 >
 > 🧪 **[QA-testes-hemonorte](https://github.com/Thiizord/QA-testes-hemonorte)** — Portfolio de QA: artefatos, análises e métricas das atividades de Quality Assurance no projeto Hemonorte.
+>
+> 🛡️ **[Sentinel-QA](https://github.com/Thiizord/Sentinel-QA)** — Plataforma independente de QA Automation e Web Security Testing. API FastAPI + SPA React com RBAC global, auditoria append-only e 89 testes. `Python` `TypeScript` `PowerShell` `JavaScript` `Dockerfile` `FastAPI` `React`
 >
 > 🤝 **[marcelopinotti/hemonorte](https://github.com/marcelopinotti/hemonorte)** — *Co-op quest*: colaborador no time — rodadas de QA (branches `qa/*`, `QA`), PRs #28 e #30 mergeados para `develop`. `Kotlin`
 >
