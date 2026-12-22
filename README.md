@@ -128,6 +128,18 @@ thiizord@arcade:~$ git status
   <a href="https://github.com/Thiizord/Planner-guild-run">
     <img src="https://img.shields.io/badge/Planner--guild--run-00E5FF?style=for-the-badge&labelColor=0D0D12" alt="Quest: Planner-guild-run"/>
   </a>
+  <a href="https://github.com/Thiizord/repo-alura">
+    <img src="https://img.shields.io/badge/repo--alura-00E5FF?style=for-the-badge&labelColor=0D0D12" alt="Quest: repo-alura"/>
+  </a>
+  <a href="https://github.com/Thiizord/Repo-Landingpage-Viviane">
+    <img src="https://img.shields.io/badge/Repo--Landingpage--Viviane-00E5FF?style=for-the-badge&labelColor=0D0D12" alt="Quest: Repo-Landingpage-Viviane"/>
+  </a>
+  <a href="https://github.com/Thiizord/repo-pizzaria">
+    <img src="https://img.shields.io/badge/repo--pizzaria-00E5FF?style=for-the-badge&labelColor=0D0D12" alt="Quest: repo-pizzaria"/>
+  </a>
+  <a href="https://github.com/Thiizord/repo-sealworld">
+    <img src="https://img.shields.io/badge/repo--sealworld-00E5FF?style=for-the-badge&labelColor=0D0D12" alt="Quest: repo-sealworld"/>
+  </a>
   <a href="https://github.com/Thiizord/QA-testes-hemonorte">
     <img src="https://img.shields.io/badge/QA--testes--hemonorte-00E5FF?style=for-the-badge&labelColor=0D0D12" alt="Quest: QA-testes-hemonorte"/>
   </a>
@@ -137,6 +149,14 @@ thiizord@arcade:~$ git status
 </div>
 
 > 🎯 **[Planner-guild-run](https://github.com/Thiizord/Planner-guild-run)** — Planner feito para o game **GuildRun**, para estudo de códigos. `JavaScript` `CSS` `Python` `HTML`
+>
+> 📚 **[repo-alura](https://github.com/Thiizord/repo-alura)** — Projetos e exercícios dos cursos da **Alura**. `HTML` `CSS` `JavaScript` `Python`
+>
+> 🌐 **[Repo-Landingpage-Viviane](https://github.com/Thiizord/Repo-Landingpage-Viviane)** — Landing page front-end. `CSS` `HTML` `JavaScript`
+>
+> 🍕 **[repo-pizzaria](https://github.com/Thiizord/repo-pizzaria)** — Website front-end de pizzaria. `HTML` `CSS`
+>
+> 🦭 **[repo-sealworld](https://github.com/Thiizord/repo-sealworld)** — Website front-end. `HTML` `CSS`
 >
 > 🧪 **[QA-testes-hemonorte](https://github.com/Thiizord/QA-testes-hemonorte)** — Portfolio de QA: artefatos, análises e métricas das atividades de Quality Assurance no projeto Hemonorte.
 >
